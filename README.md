@@ -8,9 +8,7 @@ Full-cycle web application development — from idea to architecture, frontend, 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rostiknatkha) [![FullSaaS](https://img.shields.io/badge/FullSaaS-1A3154?style=flat-square&logo=github&logoColor=white)](https://full-saas.js.org/)
 
-## 🚀 FullSaaS project
-
-### [FullSaaS](https://github.com/rostiq/full-saas)
+## 🚀 [FullSaaS](https://github.com/rostiq/full-saas) project
 
 [![FullSaaS — open-source developer tool and CLI](assets/full-saas.jpg)](https://full-saas.js.org/)
 
