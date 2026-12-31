@@ -2,13 +2,13 @@
 
 **Full-Stack Software Engineer | Cloud & DevOps**
 
-Creator & maintainer of [FullSaaS](https://full-saas.js.org/).
+Creator of [FullSaaS](https://full-saas.js.org/).
 
-I combine commercial frontend experience with full-cycle web application development — from idea and architecture to frontend, backend, testing, CI/CD, release management, cloud deployment and custom domain configuration.
+Full-cycle web application development — from idea to architecture, frontend, backend, testing, CI/CD, release management, cloud deployment and custom domain configuration.
 
-📍 Kyiv, Ukraine &nbsp; • &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rostiknatkha) [![FullSaaS](https://img.shields.io/badge/FullSaaS-1A3154?style=flat-square&logo=github&logoColor=white)](https://full-saas.js.org/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rostiknatkha) [![FullSaaS](https://img.shields.io/badge/FullSaaS-1A3154?style=flat-square&logo=github&logoColor=white)](https://full-saas.js.org/)
 
-## 🚀 Featured projects
+## 🚀 FullSaaS project
 
 ### [FullSaaS](https://github.com/rostiq/full-saas)
 
@@ -21,22 +21,6 @@ npx full-saas@latest my-app
 ```
 
 [![Website](https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://full-saas.js.org/) [![GitHub](https://img.shields.io/badge/Source-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/rostiq/full-saas) [![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/full-saas)
-
-### [Reservoir](https://reservoir.pp.ua)
-
-[![Reservoir — warehouse management system](assets/reservoir.jpg)](https://reservoir.pp.ua)
-
-A warehouse management system with hierarchical locations, nested inventory, role-based access, transactional stock movements and audit history. Built with React, TypeScript, Express, Prisma and PostgreSQL, with separate staging and production environments.
-
-[![Live app](https://img.shields.io/badge/Live_app-166534?style=flat-square&logo=googlechrome&logoColor=white)](https://reservoir.pp.ua) [![GitHub](https://img.shields.io/badge/Repository-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/rostiq/warehouse)
-
-### [Kraft](https://kraft.pp.ua)
-
-[![Kraft — bilingual theatre platform](assets/kraft.jpg)](https://kraft.pp.ua)
-
-A bilingual theatre platform with content management, user access approval, optimized media galleries and Cloudflare deployment.
-
-[![Live website](https://img.shields.io/badge/Live_website-9F1239?style=flat-square&logo=googlechrome&logoColor=white)](https://kraft.pp.ua)
 
 ## 🛠️ Tech stack
 
