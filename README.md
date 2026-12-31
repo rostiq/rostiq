@@ -36,7 +36,7 @@ npx full-saas@latest my-app
 
 **AI-assisted engineering**
 
-![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-111827?style=flat-square&logo=openai&logoColor=white) · Code review · Automated validation
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-111827?style=flat-square&logo=openai&logoColor=white)
 
 ## ⚙️ From idea to production
 
