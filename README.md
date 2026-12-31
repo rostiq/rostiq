@@ -4,7 +4,7 @@
 
 Creator & maintainer of [FullSaaS](https://full-saas.js.org/).
 
-I combine commercial frontend experience with end-to-end product engineering — from idea and architecture to frontend, backend, testing, cloud deployment, release management and custom domains.
+I combine commercial frontend experience with full-cycle web application development — from idea and architecture to frontend, backend, testing, CI/CD, release management, cloud deployment and custom domain configuration.
 
 📍 Kyiv, Ukraine &nbsp; • &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rostiknatkha) [![FullSaaS](https://img.shields.io/badge/FullSaaS-1A3154?style=flat-square&logo=github&logoColor=white)](https://full-saas.js.org/)
 
